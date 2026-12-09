@@ -1,0 +1,10 @@
+body { font-family: Arial, sans-serif; margin: 0; background: #f6f9f8; color: #222; }
+nav { background: #1f6f5c; padding: 12px 24px; display: flex; gap: 20px; align-items: center; }
+nav a { color: #fff; text-decoration: none; } nav .spacer { flex: 1; }
+main { padding: 24px; max-width: 1000px; margin: auto; }
+table { width: 100%; border-collapse: collapse; background: #fff; }
+th, td { border: 1px solid #ddd; padding: 8px; text-align: left; }
+th { background: #1f6f5c; color: #fff; }
+input, select, button { padding: 8px; margin: 4px 0; }
+button { background: #1f6f5c; color: #fff; border: 0; border-radius: 4px; cursor: pointer; }
+.erreur { color: #b22222; } .carte { background: #fff; padding: 16px; border-radius: 8px; margin-bottom: 12px; }
