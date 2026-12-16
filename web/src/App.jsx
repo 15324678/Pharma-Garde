@@ -4,6 +4,7 @@ import ProtectedRoute from './components/ProtectedRoute'
 import Login from './pages/Login'
 import Dashboard from './pages/Dashboard'
 import Stock from './pages/Stock'
+import MouvementStock from './pages/MouvementStock'
 import Reservations from './pages/Reservations'
 import ReservationDetail from './pages/ReservationDetail'
 import Paiements from './pages/Paiements'
@@ -22,6 +23,7 @@ export default function App() {
         <Route path="/login" element={<Login />} />
         <Route path="/" element={<ProtectedRoute><Dashboard /></ProtectedRoute>} />
         <Route path="/stock" element={pharm(<Stock />)} />
+        <Route path="/stock/:id/mouvement" element={pharm(<MouvementStock />)} />
         <Route path="/reservations" element={pharm(<Reservations />)} />
         <Route path="/reservations/:id" element={pharm(<ReservationDetail />)} />
         <Route path="/paiements" element={pharm(<Paiements />)} />

@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'react'
+import { Link } from 'react-router-dom'
 import api from '../api/client'
 
 const MOCK = import.meta.env.VITE_MOCK === 'true'
@@ -54,7 +55,7 @@ export default function Stock() {
       {erreur && <p className="erreur">{erreur}</p>}
       <table>
         <thead>
-          <tr><th>Médicament</th><th>Quantité</th><th>Prix (FCFA)</th><th>Péremption</th><th>État</th></tr>
+          <tr><th>Médicament</th><th>Quantité</th><th>Prix (FCFA)</th><th>Péremption</th><th>État</th><th>Action</th></tr>
         </thead>
         <tbody>
           {affiches.map((s) => {
@@ -66,6 +67,7 @@ export default function Stock() {
                 <td>{s.prix}</td>
                 <td>{s.date_peremption}</td>
                 <td><span className={`badge ${e.cle}`}>{e.libelle}</span></td>
+                <td><Link className="btn-petit" to={`/stock/${s.id}/mouvement`}>Entrée / Sortie</Link></td>
               </tr>
             )
           })}
