@@ -1,4 +1,4 @@
-import { NavLink, Outlet } from 'react-router-dom'
+import { NavLink, Link, Outlet } from 'react-router-dom'
 import { useAuth } from '../context/AuthContext'
 
 const MENU_PHARMACIEN = [
@@ -8,11 +8,13 @@ const MENU_PHARMACIEN = [
   { to: '/paiements', label: 'Paiements & factures' },
   { to: '/alertes', label: 'Alertes' },
   { to: '/profil', label: 'Profil pharmacie' },
+  { to: '/parametres', label: 'Paramètres' },
 ]
 const MENU_ADMIN = [
   { to: '/', label: 'Tableau de bord', fin: true },
   { to: '/gardes', label: 'Gardes' },
   { to: '/stats', label: 'Statistiques' },
+  { to: '/parametres', label: 'Paramètres' },
 ]
 
 function initiales(nom = '') {
@@ -38,12 +40,19 @@ export default function Layout() {
               {m.label}
             </NavLink>
           ))}
+          <button className="deconnexion" onClick={logout}>⇥ Se déconnecter</button>
         </nav>
+
+        <div className="aide">
+          <strong>Besoin d'aide ?</strong>
+          <small>Notre équipe vous accompagne.</small>
+          <Link to="/aide">Consulter le support d'aide →</Link>
+        </div>
+
         <div className="pharmacie">Pharmacie du Centre<small>Compte vérifié</small></div>
       </aside>
       <div className="contenu">
         <div className="topbar">
-          <button className="lien-bouton" onClick={logout}>Déconnexion</button>
           <div className="avatar">{initiales(user.nom)}</div>
         </div>
         <Outlet />

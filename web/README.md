@@ -28,3 +28,12 @@ Une branche par fonctionnalité (`git checkout -b feature/stock`), commits fréq
 
 ## Attention
 Les routes appelées (`/login`, `/stocks`, `/reservations`...) doivent correspondre à l'API Laravel. Convenez des formats JSON avec l'équipe backend.
+
+## Mode démonstration (à retirer avant le rendu final)
+Tant que l'API Laravel n'est pas prête, `VITE_MOCK=true` (dans `.env`) affiche des données fictives.
+
+À faire quand l'API fonctionne :
+1. Mettre `VITE_MOCK=false` dans `.env` et tester chaque page avec la vraie API.
+2. Supprimer les constantes `DEMO` et les lignes `if (MOCK)` dans : `Stock.jsx`, `FicheMedicament.jsx`, `MouvementStock.jsx`, `Reservations.jsx`, `ReservationDetail.jsx`.
+3. Supprimer le bloc `if (MOCK)` dans `src/context/AuthContext.jsx` (sinon n'importe quel mot de passe est accepté : faille de sécurité).
+4. Retirer `VITE_MOCK` de `.env.example`.

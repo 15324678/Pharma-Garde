@@ -79,3 +79,15 @@ select, textarea { padding: 10px 12px; border: 1px solid var(--bordure); border-
 .choix-type { display: flex; gap: 20px; margin-bottom: 8px; }
 .choix-type input { width: auto; margin-right: 6px; }
 .succes { color: var(--vert-fonce); font-size: 14px; }
+
+.gros-chiffre { font-size: 36px; font-weight: 700; margin: 4px 0; }
+
+.action-bloc { display: block; text-align: left; text-decoration: none; margin-bottom: 10px; }
+.action-lien { display: block; background: none; border: 0; padding: 10px 4px; color: var(--vert-fonce); font-weight: 600; font-size: 14px; cursor: pointer; text-decoration: none; text-align: left; }
+
+.menu .deconnexion { background: none; border: 0; text-align: left; padding: 10px 12px; margin-top: 8px; color: var(--gris-texte); font-size: 14px; cursor: pointer; border-radius: 8px; }
+.menu .deconnexion:hover { background: var(--fond); }
+.aide { padding: 14px 8px; font-size: 13px; }
+.aide strong { display: block; font-size: 14px; }
+.aide small { display: block; color: var(--gris-texte); margin: 4px 0 8px; }
+.aide a { color: var(--vert-fonce); font-weight: 600; text-decoration: none; }

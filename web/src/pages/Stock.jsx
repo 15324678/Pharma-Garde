@@ -62,7 +62,7 @@ export default function Stock() {
             const e = etat(s)
             return (
               <tr key={s.id}>
-                <td>{s.medicament.nom_commercial}</td>
+                <td><Link to={`/stock/${s.id}`}>{s.medicament.nom_commercial}</Link></td>
                 <td>{s.quantite}</td>
                 <td>{s.prix}</td>
                 <td>{s.date_peremption}</td>

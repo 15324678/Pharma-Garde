@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react'
-import { Link, useNavigate, useParams } from 'react-router-dom'
+import { Link, useNavigate, useParams, useSearchParams } from 'react-router-dom'
 import api from '../api/client'
 
 const MOCK = import.meta.env.VITE_MOCK === 'true'
@@ -13,10 +13,11 @@ const aujourdhui = () => new Date().toISOString().slice(0, 10)
 
 export default function MouvementStock() {
   const { id } = useParams()
+  const [params] = useSearchParams()
   const navigate = useNavigate()
   const [stocks, setStocks] = useState([])
   const [medId, setMedId] = useState(id)
-  const [type, setType] = useState('entree')
+  const [type, setType] = useState(params.get('type') === 'sortie' ? 'sortie' : 'entree')
   const [quantite, setQuantite] = useState('')
   const [date, setDate] = useState(aujourdhui())
   const [motif, setMotif] = useState('')
