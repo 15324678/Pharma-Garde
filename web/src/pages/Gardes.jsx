@@ -1,4 +1,9 @@
 export default function Gardes() {
-  // TODO : liste des gardes (GET /gardes?ville=&semaine=) et formulaire de publication (POST /admin/gardes)
-  return <h2>Gestion des gardes</h2>
+  // TODO : reproduire l'écran « Gardes » de la maquette Figma
+  return (
+    <>
+      <h1 className="page-titre">Gardes</h1>
+      <p className="page-sous-titre">Publication des pharmacies de garde</p>
+    </>
+  )
 }

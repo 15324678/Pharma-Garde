@@ -20,12 +20,13 @@ export default function Login() {
   }
 
   return (
-    <form onSubmit={handleSubmit} className="carte">
-      <h2>Connexion</h2>
-      <input type="email" placeholder="Email" value={email} onChange={(e) => setEmail(e.target.value)} required /><br />
-      <input type="password" placeholder="Mot de passe" value={password} onChange={(e) => setPassword(e.target.value)} required /><br />
+    <form onSubmit={handleSubmit} className="carte connexion">
+      <h2 style={{ color: 'var(--vert)' }}>PharmaGarde</h2>
+      <p className="page-sous-titre">Connexion à l'espace professionnel</p>
+      <input type="email" placeholder="Email" value={email} onChange={(e) => setEmail(e.target.value)} required />
+      <input type="password" placeholder="Mot de passe" value={password} onChange={(e) => setPassword(e.target.value)} required />
       {erreur && <p className="erreur">{erreur}</p>}
-      <button type="submit">Se connecter</button>
+      <button type="submit" className="btn btn-vert" style={{ marginTop: 12, width: '100%' }}>Se connecter</button>
     </form>
   )
 }

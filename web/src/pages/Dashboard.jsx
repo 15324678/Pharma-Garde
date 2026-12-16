@@ -3,10 +3,10 @@ import { useAuth } from '../context/AuthContext'
 export default function Dashboard() {
   const { user } = useAuth()
   return (
-    <div className="carte">
-      <h2>Bienvenue, {user.nom}</h2>
-      <p>Rôle : {user.role}</p>
-      {/* TODO : afficher des indicateurs (ruptures, réservations en attente) via l'API */}
-    </div>
+    <>
+      <h1 className="page-titre">Tableau de bord</h1>
+      <p className="page-sous-titre">Bienvenue, {user.nom}</p>
+      {/* TODO : indicateurs (réservations à traiter, ruptures, encaissements) */}
+    </>
   )
 }
